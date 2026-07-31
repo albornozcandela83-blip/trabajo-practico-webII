@@ -1,0 +1,85 @@
+let nombre: string = "Cande"
+nombre = 12
+
+function saludar(nombre: string) {
+    return "Hola," + nombre
+}
+
+console.log(saludar(67))
+
+interface Alumno {
+    nombre: string;
+    nota: number;
+}
+
+let Alumno:Alumno ={
+  nombre:"Sofia",
+  nota:10,
+}
+
+let num:number = Number(prompt("Ingresa un uero del 1 al 7"));
+
+switch (num){
+   case 1:
+   console.log("Lunes")
+   break;
+   case 2:
+   console.log("Martes")
+   break;
+   case 3:
+   console.log("Miércoles")
+   break;
+   case 4:
+   console.log("Jueves")
+   break;
+   case 5:
+   console.log("Viernes")
+   break;
+   case 6:
+   console.log("Sabado")
+   break;
+   case 7:
+   console.log("Domingo")
+   break;
+   default:
+   console.log("Día invalido")
+}
+
+let operacion:number = Number(prompt(`
+1 - Sumar
+2 - Restar
+3 - Multiplicar
+4 - Dividir`))
+let num1:number = Number(prompt("Ingrese ele primer número"))
+let num2:number=Number(prompt("Ingrese el siguiente úmero"))
+
+switch(operacion){
+    case 1:
+    console.log(`La suma de ${num1} + ${num2} =${(num1+num2)}`)
+    break;
+    case 2:
+    console.log(`La resta de ${num1} - ${num2} = ${(num1+num2)}`)
+    break;
+    case 3:
+    console.log(`La multiplicación de ${num1} x ${num2} = ${(num1*num2)}`)
+    break;
+    case 4:
+    if( num2===0){
+        console.log("No se puede dividir por cero")
+    }
+    console.log(`La división de ${num1} / ${num2} = ${(num1/num2)}`)
+    break;
+    default:
+    console.log("Operación no valida")
+}
+
+
+let precio:number = Number(prompt("Ingrese el precio del producto"))
+let cantProductos:number=0;
+let total:number = 0;
+while(precio!== 0){
+     precio = Number(prompt("Ingrese el precio del producto"))
+    cantProductos++
+    total*=precio
+}
+console.log("Total:"+cantProductos+"-> $"+total )
